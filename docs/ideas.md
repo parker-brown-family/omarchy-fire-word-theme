@@ -32,11 +32,16 @@ These would ship as files in the theme where Omarchy allows it, or as notes for 
 - **Focus is attention.** The focused window's border is lit gold to ember; unfocused borders are nearly black. A thin gradient from the top edge, as if the light were above.
 - **The cursor is a candle.** The terminal cursor in `accent`, maybe with a slight warm glow where the terminal allows it.
 - **Selection is firelight.** Selected text on a dark ember (`#3A2110`), in white-hot `#FFF5DB`.
-- **The screensaver is the written world.** Omarchy's screensaver runs text effects over the screen. Ours would run the writing down the screen in gold, with sparks lifting off the top.
+- **The screensaver is the written world.** Omarchy's screensaver (`omarchy-screensaver`, Rust, MIT) already has `matrix`, `burn`, `rain` and `smoke` effects from ttfx, and plays whatever is in `~/.config/omarchy/branding/screensaver.txt`. A first step is John 1:1 there with `--effect burn` or `--effect matrix`. The real thing is a new ttfx effect: gold writing running down the screen, sparks lifting off the top, and a flame that renders what it passes.
 - **The lock screen goes electric.** Locking is the one time the screen goes flat black, the way a flashlight erases the world. Unlocking lights it again.
 - **Waking the screen** could play the wallpaper's intro: the writing first, then the flame catching.
 - **btop** in gold and ember, with graphs that rise like sparks.
 - **A shell plugin, later:** a lamp that follows the pointer over the wallpaper and renders the scene under it. A live version of this already exists as a WebGL page; it would have to run cheaply enough to leave on.
+
+## Pictures we're looking at
+
+- **[Last Call](https://github.com/OldJobobo/omarchy-last-call-theme)** by OldJobobo, with artwork by Daniil Alekseev: a Japanese back street at night with small real lights (a lamp, a lit window, a phone booth in cold white and again in warm red). It is the closest existing picture to the street this theme grew from. Using it would need the artist's permission, so for now it's only a reference.
+- **[Phosphor OS](https://github.com/OldJobobo/omarchy-phosphor-os-theme)** by OldJobobo: green matrix code, including a figure that exists only as brighter rain, and code pouring off a ring like water. Reference only.
 
 ## Open questions
 
