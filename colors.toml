@@ -1,0 +1,41 @@
+# Fire Word · a draft. Black ground, gold writing, and the colours of the surfaces a flame gives back.
+# The writing:  gold #FFBD5C, white at the head of a stream #FFF5DB, red as it dies #E0533A.
+# The surfaces: pink, sage and mustard plaster, a dark red door, brass, wet stone, a pale blue dress.
+mode = "dark"
+
+# Electric darkness: flat black, with a little ember in it
+background = "#070403"
+dark_background = "#040201"
+darker_background = "#000000"
+lighter_background = "#1A100A"
+selection = "#3A2110"
+selection_foreground = "#FFF5DB"
+
+# Candlelit parchment for text; gold writing for the accent
+foreground = "#EFDDBF"
+dark_foreground = "#C9B08A"
+light_foreground = "#F6E8CF"
+bright_foreground = "#FFF5DB"
+muted = "#8A6E52"
+accent = "#FFBD5C"
+
+# Terminal roles: the rendered street
+red = "#E0533A"
+orange = "#F28C28"
+yellow = "#E8B84A"
+green = "#9DB38A"
+cyan = "#8FB3AE"
+blue = "#8FA9C8"
+magenta = "#D98A8E"
+brown = "#A0703A"
+
+bright_red = "#F27A5E"
+bright_yellow = "#F5CF72"
+bright_green = "#B7CCA3"
+bright_cyan = "#A9CCC7"
+bright_blue = "#AAC2DD"
+bright_magenta = "#EBA6A9"
+
+# The window you attend to burns gold to ember; the rest stay dark
+hyprland_active_border = "rgb(FFBD5C) rgb(E0533A) 45deg"
+hyprland_inactive_border = "rgb(1A100A)"
